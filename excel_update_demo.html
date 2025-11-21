@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Excel Update Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #4A90E2;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        .sent {
+            background-color: #d4edda;
+            color: #155724;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+        .pending {
+            background-color: #f8d7da;
+            color: #721c24;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+        .instructions {
+            background-color: #e7f3ff;
+            border-left: 4px solid #4A90E2;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .process-steps {
+            background-color: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Excel Update Demo</h1>
+        
+        <div class="instructions">
+            <h3>How Excel Status Updates Work:</h3>
+            <p>When you send an email and mark it as sent in the application, the Excel file is automatically updated with the status and timestamp.</p>
+        </div>
+        
+        <h3>Before Sending Emails:</h3>
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Status</th>
+                <th>Sent Date</th>
+            </tr>
+            <tr>
+                <td>John Doe</td>
+                <td>john.doe@example.com</td>
+                <td><span class="pending">Pending</span></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Jane Smith</td>
+                <td>jane.smith@example.com</td>
+                <td><span class="pending">Pending</span></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Bob Johnson</td>
+                <td>bob.johnson@example.com</td>
+                <td><span class="pending">Pending</span></td>
+                <td></td>
+            </tr>
+        </table>
+        
+        <div class="process-steps">
+            <h3>Process Steps:</h3>
+            <ol>
+                <li>User clicks "Send Email" for John Doe</li>
+                <li>Outlook.com opens with pre-filled email details</li>
+                <li>User logs in and sends the email</li>
+                <li>User returns to application and clicks "Mark as Sent"</li>
+                <li>Application updates Excel file with "Sent" status and timestamp</li>
+            </ol>
+        </div>
+        
+        <h3>After Sending Email to John Doe:</h3>
+        <table>
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Status</th>
+                <th>Sent Date</th>
+            </tr>
+            <tr>
+                <td>John Doe</td>
+                <td>john.doe@example.com</td>
+                <td><span class="sent">Sent</span></td>
+                <td>2023-06-15 14:30:25</td>
+            </tr>
+            <tr>
+                <td>Jane Smith</td>
+                <td>jane.smith@example.com</td>
+                <td><span class="pending">Pending</span></td>
+                <td></td>
+            </tr>
+            <tr>
+                <td>Bob Johnson</td>
+                <td>bob.johnson@example.com</td>
+                <td><span class="pending">Pending</span></td>
+                <td></td>
+            </tr>
+        </table>
+        
+        <div class="instructions">
+            <h3>Key Features:</h3>
+            <ul>
+                <li>Status column shows whether an email has been sent</li>
+                <li>Sent Date column shows when the email was sent</li>
+                <li>Excel file is automatically updated when you mark an email as sent</li>
+                <li>You can download the updated Excel file at any time</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

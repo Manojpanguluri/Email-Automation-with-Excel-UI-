@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Outlook.com Integration Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .email-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            background-color: #fff;
+        }
+        .email-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        .recipient-info {
+            flex: 1;
+        }
+        .recipient-name {
+            font-weight: bold;
+            font-size: 1.2em;
+            color: #333;
+        }
+        .recipient-email {
+            color: #666;
+            margin: 5px 0;
+        }
+        .send-button {
+            background-color: #4A90E2;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 10px 20px;
+            font-weight: bold;
+            text-decoration: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        .send-button:hover {
+            background-color: #357ABD;
+            transform: translateY(-2px);
+        }
+        .instructions {
+            background-color: #e7f3ff;
+            border-left: 4px solid #4A90E2;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .security-note {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .process-steps {
+            background-color: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Outlook.com Integration Demo</h1>
+        
+        <div class="instructions">
+            <h3>How It Works:</h3>
+            <p>Clicking the "Send Email" button below will open Outlook.com in your web browser with pre-filled email details. You will then need to log in to your account to send the email.</p>
+        </div>
+        
+        <div class="email-card">
+            <div class="email-header">
+                <div class="recipient-info">
+                    <div class="recipient-name">John Doe</div>
+                    <div class="recipient-email">john.doe@example.com</div>
+                    <div class="recipient-email">Status: Pending</div>
+                </div>
+                <a href="https://outlook.live.com/mail/0/deeplink/compose?to=john.doe@example.com&subject=Test%20Subject&body=Dear%20John%20Doe%2C%0A%0AThis%20is%20a%20test%20email%20body." class="send-button" target="_blank">Send Email</a>
+            </div>
+        </div>
+        
+        <div class="email-card">
+            <div class="email-header">
+                <div class="recipient-info">
+                    <div class="recipient-name">Jane Smith</div>
+                    <div class="recipient-email">jane.smith@example.com</div>
+                    <div class="recipient-email">Status: Pending</div>
+                </div>
+                <a href="https://outlook.live.com/mail/0/deeplink/compose?to=jane.smith@example.com&subject=Test%20Subject&body=Dear%20Jane%20Smith%2C%0A%0AThis%20is%20a%20test%20email%20body." class="send-button" target="_blank">Send Email</a>
+            </div>
+        </div>
+        
+        <div class="process-steps">
+            <h3>Process Steps:</h3>
+            <ol>
+                <li>Click the "Send Email" button</li>
+                <li>Outlook.com opens in your web browser</li>
+                <li>Email details (recipient, subject, body) are pre-filled</li>
+                <li>You manually log in to your Outlook account</li>
+                <li>You review and send the email</li>
+                <li>Return to the application to mark as sent</li>
+            </ol>
+        </div>
+        
+        <div class="security-note">
+            <h3>Security Information:</h3>
+            <p><strong>Important:</strong> The application does NOT automatically log in to your Outlook account. This is by design for security reasons:</p>
+            <ul>
+                <li>Automatic login would require storing your password, which is a security risk</li>
+                <li>Microsoft blocks automated login attempts as a security measure</li>
+                <li>Manual login is more secure and complies with Microsoft's policies</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

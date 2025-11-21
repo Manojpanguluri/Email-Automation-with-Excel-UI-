@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Button Styling Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f8f9fa;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            color: #212529;
+        }
+        
+        /* Button styling - Modern light blue with rounded corners */
+        .send-button {
+            background-color: #4A90E2;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 8px 16px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+        }
+        
+        .send-button:hover {
+            background-color: #357ABD;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        }
+        
+        .send-button:active {
+            transform: translateY(0);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .button-container {
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Email Automation Button Styling</h1>
+        <p>This demo shows the updated Send Email button styling with:</p>
+        <ul>
+            <li>Solid light blue color (#4A90E2)</li>
+            <li>Rounded corners (8px border-radius)</li>
+            <li>Smooth hover effects (slightly darker shade on hover)</li>
+            <li>Subtle lift effect on hover</li>
+            <li>Professional appearance</li>
+        </ul>
+        
+        <div class="button-container">
+            <a href="#" class="send-button">Send Email</a>
+        </div>
+        
+        <p>The buttons in both the Tkinter and Streamlit applications have been updated with this modern styling.</p>
+    </div>
+</body>
+</html>
